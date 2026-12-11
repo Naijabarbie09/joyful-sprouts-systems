@@ -12,7 +12,7 @@ Placeholders in [BRACKETS] are for you to fill in. Nothing here claims income, r
 | Brand | The Intentional Woman (trademark not yet checked) |
 | Product | 2027: The Year of Execution |
 | Format | 33-page printable, hyperlinked PDF (Letter size) + 16-page completed fictional example + Read Me First guide |
-| Launch price | $9.99 (first 20 buyers or until Jan 5, 2027) |
+| Launch price | $9.99 (through December 31, 2026) |
 | Regular price | $14.99 |
 | Target launch | December 18, 2026 |
 | Goal | 20 paying customers |
@@ -124,7 +124,7 @@ Use your own 2027 planning as the content. Share real, non-private details only:
 ### Launch-day caption
 > Planning your 2027? I made something for the woman who has big goals and a full life.
 > **2027: The Year of Execution** is a 33-page faith-led planner with a capacity calculator, decision pages, money and business planning, monthly and quarterly resets, and a completed example so you can see how it works.
-> Launch price $9.99 until [DATE]. Printable or iPad-ready. Link in bio: [CHECKOUT LINK]
+> Launch price $9.99 through December 31. Printable or iPad-ready. Link in bio: [CHECKOUT LINK]
 > Pray. Plan. Build. Execute. 🤍
 
 ### DM / text to people who show interest
@@ -134,7 +134,7 @@ Use your own 2027 planning as the content. Share real, non-private details only:
 **Subject:** Plan 2027 with me
 
 > I built a planner for the way I want to run 2027: prayerful, realistic and focused on finishing. It has a capacity calculator so I stop adding goals I cannot carry, plus pages for money, business, monthly resets and quarterly decisions.
-> It launches [DATE] at $9.99. If you would like it, here is the link: [CHECKOUT LINK].
+> It launches December 18 at $9.99. If you would like it, here is the link: [CHECKOUT LINK].
 > Reply and tell me which page you want to use first.
 
 ### After the first buyers
@@ -147,7 +147,7 @@ Use your own 2027 planning as the content. Share real, non-private details only:
 ## 5. Before you press publish: checklist
 
 - [ ] Trademark and name search done (USPTO, Etsy, Instagram, TikTok, domain)
-- [ ] Fill in [YOUR SUPPORT EMAIL] and [YOUR NAME OR BUSINESS NAME] on page 2 of the Read Me First guide, and re-export it
+- [ ] Fill in [YOUR SUPPORT EMAIL] on page 2 of the Read Me First guide, and re-export it
 - [ ] Open the planner in GoodNotes on your iPad and test links and writing
 - [ ] Print three pages and check colours and margins
 - [ ] Read the blank planner start to finish for typos

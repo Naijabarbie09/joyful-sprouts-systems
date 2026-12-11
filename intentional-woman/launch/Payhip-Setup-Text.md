@@ -8,7 +8,7 @@ Payhip's screens and field names may differ slightly from the labels below. Conf
 - [ ] Add your tax and business details as the platform asks
 - [ ] Confirm the plan is Free Forever to start
 - [ ] Turn on automatic email delivery of the download
-- [ ] Add your store name: [BUSINESS NAME]
+- [ ] Add your store name: The Intentional Woman (by Felicia Oyewole)
 
 ## 2. Product page
 
@@ -37,7 +37,7 @@ A 33-page printable and iPad-ready faith-led planner with a capacity calculator,
 > Tip: this week, complete pages 3 through 8 and choose your lead goal.
 > If a file does not open, reply to this email or write to [YOUR SUPPORT EMAIL] and we will send a working copy.
 > Pray. Plan. Build. Execute.
-> — [BUSINESS NAME]
+> — The Intentional Woman (by Felicia Oyewole)
 
 ## 4. Receipt / terms line (match the guide)
 Digital download. Personal-use license. All sales are final. If your file does not work, contact [YOUR SUPPORT EMAIL]. This planner is a planning tool and is not financial, legal, tax, business or medical advice.
