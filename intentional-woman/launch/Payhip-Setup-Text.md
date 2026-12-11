@@ -35,12 +35,12 @@ A 33-page printable and iPad-ready faith-led planner with a capacity calculator,
 > Your files are below: the planner, the completed fictional example and the Read Me First guide.
 > Start with the Read Me First guide. It shows how to use the planner on an iPad or print it, and it contains the personal-use license.
 > Tip: this week, complete pages 3 through 8 and choose your lead goal.
-> If a file does not open, reply to this email or write to [YOUR SUPPORT EMAIL] and we will send a working copy.
+> If a file does not open, reply to this email or write to feliciabookings@gmail.com and we will send a working copy.
 > Pray. Plan. Build. Execute.
 > — The Intentional Woman (by Felicia Oyewole)
 
 ## 4. Receipt / terms line (match the guide)
-Digital download. Personal-use license. All sales are final. If your file does not work, contact [YOUR SUPPORT EMAIL]. This planner is a planning tool and is not financial, legal, tax, business or medical advice.
+Digital download. Personal-use license. All sales are final. If your file does not work, contact feliciabookings@gmail.com. This planner is a planning tool and is not financial, legal, tax, business or medical advice.
 
 ## 5. Discount code (optional)
 - Launch price is already $9.99, so you do not need a code for launch.

@@ -84,7 +84,7 @@ This is an instant digital download. Nothing is shipped. Personal-use license. A
 **Is 2027 dated?** The monthly pages include 2027 calendars (Monday start). Other pages are undated.
 **Will you offer a Sunday-start or undated version?** [Decide later. Ask buyers and build it only if people ask.]
 **Can I share it with a friend?** Please ask them to get their own copy. Group licenses are available on request.
-**Can I get a refund?** Because it is a digital download, sales are final. If your file does not work, contact [YOUR SUPPORT EMAIL] and we will fix it.
+**Can I get a refund?** Because it is a digital download, sales are final. If your file does not work, contact feliciabookings@gmail.com and we will fix it.
 
 ---
 
@@ -147,7 +147,6 @@ Use your own 2027 planning as the content. Share real, non-private details only:
 ## 5. Before you press publish: checklist
 
 - [ ] Trademark and name search done (USPTO, Etsy, Instagram, TikTok, domain)
-- [ ] Fill in [YOUR SUPPORT EMAIL] on page 2 of the Read Me First guide, and re-export it
 - [ ] Open the planner in GoodNotes on your iPad and test links and writing
 - [ ] Print three pages and check colours and margins
 - [ ] Read the blank planner start to finish for typos
