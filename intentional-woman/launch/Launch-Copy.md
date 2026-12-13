@@ -75,7 +75,7 @@ You do not lack ideas. You have a full calendar, a few goals you care about, a b
 This is an instant digital download. Nothing is shipped. Personal-use license. All sales are final. The planner is a planning and reflection tool and is not financial, legal, tax, business or medical advice.
 
 ### Call to action
-**Get the planner for $9.99 (launch price, regular price $14.99)** → [CHECKOUT LINK]
+**Get the planner for $9.99 (launch price, regular price $14.99)** → https://payhip.com/b/PcTMW
 
 ### FAQ
 **Is this printed or digital?** Digital. You download a PDF and print it or write on it digitally.
@@ -124,17 +124,17 @@ Use your own 2027 planning as the content. Share real, non-private details only:
 ### Launch-day caption
 > Planning your 2027? I made something for the woman who has big goals and a full life.
 > **2027: The Year of Execution** is a 33-page faith-led planner with a capacity calculator, decision pages, money and business planning, monthly and quarterly resets, and a completed example so you can see how it works.
-> Launch price $9.99 through December 31. Printable or iPad-ready. Link in bio: [CHECKOUT LINK]
+> Launch price $9.99 through December 31. Printable or iPad-ready. Link in bio: https://payhip.com/b/PcTMW
 > Pray. Plan. Build. Execute. 🤍
 
 ### DM / text to people who show interest
-> Hi [Name]! Thank you for asking about the planner. Here is the link: [CHECKOUT LINK]. It is $9.99 this week and goes up after. It works on an iPad or printed. If you have any questions, I am happy to help.
+> Hi [Name]! Thank you for asking about the planner. Here is the link: https://payhip.com/b/PcTMW. It is $9.99 this week and goes up after. It works on an iPad or printed. If you have any questions, I am happy to help.
 
 ### Email or message to your warm audience
 **Subject:** Plan 2027 with me
 
 > I built a planner for the way I want to run 2027: prayerful, realistic and focused on finishing. It has a capacity calculator so I stop adding goals I cannot carry, plus pages for money, business, monthly resets and quarterly decisions.
-> It launches December 18 at $9.99. If you would like it, here is the link: [CHECKOUT LINK].
+> It launches December 18 at $9.99. If you would like it, here is the link: https://payhip.com/b/PcTMW.
 > Reply and tell me which page you want to use first.
 
 ### After the first buyers
